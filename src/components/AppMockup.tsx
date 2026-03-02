@@ -1,9 +1,9 @@
 export default function AppMockup() {
   const candidates = [
-    { name: "田中 太郎", channel: "リクナビ", stage: "一次面接", match: 87, reason: "実務経験5年+、リーダー経験あり" },
-    { name: "佐藤 花子", channel: "エージェント", stage: "最終面接", match: 92, reason: "技術力◎、カルチャーフィット◎" },
-    { name: "鈴木 一郎", channel: "リファラル", stage: "書類選考", match: 74, reason: "AI自動評価: スキルマッチ" },
-    { name: "高橋 美咲", channel: "自社サイト", stage: "内定", match: 95, reason: "全面接官が高評価、即戦力" },
+    { name: "田中 太郎", channel: "エージェント", stage: "書類選考", match: 87, reason: "実務経験5年+、スキルマッチ◎" },
+    { name: "佐藤 花子", channel: "リファラル", stage: "最終面接", match: 92, reason: "技術力◎、カルチャーフィット◎" },
+    { name: "鈴木 一郎", channel: "自社サイト", stage: "一次面接", match: 74, reason: "AI自動スコアリング済" },
+    { name: "高橋 美咲", channel: "エージェント", stage: "内定", match: 95, reason: "全面接官が高評価、即戦力" },
   ];
 
   const stageColor: Record<string, string> = {
@@ -14,7 +14,6 @@ export default function AppMockup() {
   };
 
   const channelColor: Record<string, string> = {
-    リクナビ: "bg-purple-100 text-purple-700",
     エージェント: "bg-pink-100 text-pink-700",
     リファラル: "bg-teal-100 text-teal-700",
     自社サイト: "bg-indigo-100 text-indigo-700",
@@ -31,7 +30,7 @@ export default function AppMockup() {
         </div>
         <div className="flex-1 mx-4">
           <div className="bg-gray-700 rounded-md px-3 py-1 text-xs text-gray-400 text-center">
-            app.opinio-ats.com/candidates
+            app.opinio-ats.com/dashboard
           </div>
         </div>
       </div>
@@ -46,9 +45,9 @@ export default function AppMockup() {
             </span>
             <div className="hidden sm:flex gap-4 text-xs text-white/60">
               <span className="text-white/90 border-b border-accent pb-0.5">
-                候補者
+                ダッシュボード
               </span>
-              <span>求人</span>
+              <span>候補者</span>
               <span>評価</span>
               <span>分析</span>
             </div>
@@ -58,15 +57,15 @@ export default function AppMockup() {
         {/* Stats bar */}
         <div className="px-4 py-3 bg-gray-50 border-b border-gray-100 flex gap-6 text-xs">
           <div>
-            <span className="text-gray-400">総候補者</span>
-            <span className="ml-1.5 font-semibold text-primary">128</span>
+            <span className="text-gray-400">今日のタスク</span>
+            <span className="ml-1.5 font-semibold text-accent">3件完了済</span>
           </div>
           <div>
-            <span className="text-gray-400">判断記録率</span>
-            <span className="ml-1.5 font-semibold text-accent">94%</span>
+            <span className="text-gray-400">新規推薦</span>
+            <span className="ml-1.5 font-semibold text-primary">5名</span>
           </div>
           <div className="hidden sm:block">
-            <span className="text-gray-400">平均マッチ度</span>
+            <span className="text-gray-400">平均マッチスコア</span>
             <span className="ml-1.5 font-semibold text-secondary">82%</span>
           </div>
         </div>
@@ -78,8 +77,8 @@ export default function AppMockup() {
               <tr className="border-b border-gray-100 text-gray-400 text-left">
                 <th className="px-4 py-2 font-medium">候補者名</th>
                 <th className="px-4 py-2 font-medium">ステータス</th>
-                <th className="px-4 py-2 font-medium hidden sm:table-cell">マッチ度</th>
-                <th className="px-4 py-2 font-medium hidden sm:table-cell">判断理由</th>
+                <th className="px-4 py-2 font-medium hidden sm:table-cell">マッチスコア</th>
+                <th className="px-4 py-2 font-medium hidden sm:table-cell">AI評価サマリー</th>
               </tr>
             </thead>
             <tbody>

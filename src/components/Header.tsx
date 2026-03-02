@@ -15,16 +15,22 @@ export default function Header() {
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           <a
-            href="#philosophy"
+            href="#benefits"
             className="text-sm text-gray-600 hover:text-primary transition"
           >
-            思想
+            ベネフィット
           </a>
           <a
-            href="#features"
+            href="#story"
             className="text-sm text-gray-600 hover:text-primary transition"
           >
-            機能
+            活用イメージ
+          </a>
+          <a
+            href="#voices"
+            className="text-sm text-gray-600 hover:text-primary transition"
+          >
+            導入者の声
           </a>
           <a
             href="#flow"
@@ -81,18 +87,25 @@ export default function Header() {
       {menuOpen && (
         <div className="md:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-3">
           <a
-            href="#philosophy"
+            href="#benefits"
             className="block text-sm text-gray-600"
             onClick={() => setMenuOpen(false)}
           >
-            思想
+            ベネフィット
           </a>
           <a
-            href="#features"
+            href="#story"
             className="block text-sm text-gray-600"
             onClick={() => setMenuOpen(false)}
           >
-            機能
+            活用イメージ
+          </a>
+          <a
+            href="#voices"
+            className="block text-sm text-gray-600"
+            onClick={() => setMenuOpen(false)}
+          >
+            導入者の声
           </a>
           <a
             href="#flow"

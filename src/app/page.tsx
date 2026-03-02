@@ -2,11 +2,10 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Numbers from "@/components/Numbers";
 import Logos from "@/components/Logos";
-import Problems from "@/components/Problems";
-import Philosophy from "@/components/Philosophy";
-import Features from "@/components/Features";
-import Comparison from "@/components/Comparison";
+import Benefits from "@/components/Benefits";
+import Story from "@/components/Story";
 import Testimonials from "@/components/Testimonials";
+import FeatureList from "@/components/FeatureList";
 import Flow from "@/components/Flow";
 import FAQ from "@/components/FAQ";
 import CTA from "@/components/CTA";
@@ -22,11 +21,10 @@ export default function Home() {
         <Hero />
         <Numbers />
         <Logos />
-        <Problems />
-        <Philosophy />
-        <Features />
-        <Comparison />
+        <Benefits />
+        <Story />
         <Testimonials />
+        <FeatureList />
         <Flow />
         <FAQ />
         <CTA />

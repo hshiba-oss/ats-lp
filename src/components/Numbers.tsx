@@ -3,7 +3,7 @@ import FadeIn from "./FadeIn";
 const stats = [
   { value: "70%", label: "管理工数を削減", sub: "平均値" },
   { value: "2週間", label: "最短導入期間", sub: "初期設定込み" },
-  { value: "4ch", label: "対応チャネル", sub: "媒体・エージェント他" },
+  { value: "3x", label: "内定承諾率の改善", sub: "候補者体験の向上" },
   { value: "0円", label: "初期費用", sub: "トライアル期間中" },
 ];
 

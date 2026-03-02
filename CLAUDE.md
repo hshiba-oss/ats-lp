@@ -4,13 +4,22 @@
 
 Opinio ATS（採用管理システム）の販売用シングルLP。Vercelにデプロイ予定。
 
-### プロダクトの思想
+### プロダクトコンセプト
 
-Opinio ATSは「採用判断を再現可能にする」ためのATS。従来のATSが「誰が・今・どこにいるか」を管理するのに対し、Opinioは「なぜその判断をしたか」を記録する。中途採用から始める理由は、定量的な評価基準が確立されていない領域だから。
+「使うたびに、採用が進化する。」
+
+Opinio ATSはAI時代の採用インフラ。管理ツールではなく、採用が育つインフラとして位置づける。4つのベネフィット（短期：ルーティン自動化、短期〜中期：評価のデータ化、中期：候補者体験向上、長期：採用精度の成長）を軸にストーリーで訴求。
+
+### VISION / MISSION / VALUE
+
+- VISION: すべての選択肢に、納得のいくストーリーを。
+- MISSION: AI時代のキャリアインフラになる。
+- VALUE: The Dream Team / Truth First / Think Big
 
 ### コアメッセージ
 
-- タグライン: 「採用判断を、再現可能にする。」
+- タグライン: 「データが、採用を変える。」
+- コンセプト: 「使うたびに、採用が進化する。」
 - CTAは全て「資料請求」に統一
 - アイコンはLucide Reactを使用（絵文字は使わない）
 
@@ -49,18 +58,16 @@ ats-lp/
 │   │   ├── not-found.tsx       # 404ページ
 │   │   └── privacy/page.tsx    # プライバシーポリシー
 │   └── components/
-│       ├── Header.tsx          # 固定ヘッダー（思想・機能・導入の流れ・FAQ・資料請求）
-│       ├── Hero.tsx            # ファーストビュー + AppMockup
-│       ├── AppMockup.tsx       # 製品モックアップ（マッチ度・判断理由カラム）
+│       ├── Header.tsx          # 固定ヘッダー（ベネフィット・活用イメージ・導入者の声・導入の流れ・FAQ・資料請求）
+│       ├── Hero.tsx            # ファーストビュー「データが、採用を変える。」+ AppMockup
+│       ├── AppMockup.tsx       # 製品モックアップ（ダッシュボード・マッチスコア・AI評価）
 │       ├── Numbers.tsx         # 実績数字バッジ
 │       ├── Logos.tsx           # 導入企業ロゴ（プレースホルダー）
-│       ├── Problems.tsx        # 課題提起「採用の本当の失敗とは？」
-│       ├── Philosophy.tsx      # Opinioの思想（3つの柱）
-│       ├── Features.tsx        # 機能紹介（コア4 + サブ6）
-│       ├── Comparison.tsx      # 競合比較表
-│       ├── Testimonials.tsx    # お客様の声（プレースホルダー）
+│       ├── Benefits.tsx        # 4つのベネフィット（ルーティン自動化・評価データ化・候補者体験・採用精度成長）
+│       ├── Story.tsx           # 採用担当者の1日（朝・昼・夕方・夜のタイムライン）
+│       ├── Testimonials.tsx    # 導入者の声（3名の長編エピソード・アコーディオン形式）
 │       ├── Flow.tsx            # 導入の流れ（4ステップ）
-│       ├── FAQ.tsx             # FAQ（アコーディオン）
+│       ├── FAQ.tsx             # FAQ（アコーディオン・7問）
 │       ├── CTA.tsx             # CTA帯
 │       ├── HubSpotForm.tsx     # HubSpotフォーム埋め込み
 │       ├── Security.tsx        # セキュリティ
@@ -74,10 +81,17 @@ ats-lp/
 └── package.json
 ```
 
+### 旧コンポーネント（未使用・削除可）
+
+- `Problems.tsx` - 旧: 課題提起セクション（Benefits.tsxに統合）
+- `Philosophy.tsx` - 旧: 思想セクション（Benefits.tsxに統合）
+- `Features.tsx` - 旧: 機能紹介セクション（Benefits.tsxに統合）
+- `Comparison.tsx` - 旧: 競合比較表（削除済）
+
 ## セクション順序（page.tsx）
 
 ```
-Header → Hero → Numbers → Logos → Problems → Philosophy → Features → Comparison → Testimonials → Flow → FAQ → CTA → HubSpotForm → Security → Footer
+Header → Hero → Numbers → Logos → Benefits → Story → Testimonials → Flow → FAQ → CTA → HubSpotForm → Security → Footer
 ```
 
 ## HubSpot連携
@@ -93,10 +107,10 @@ Header → Hero → Numbers → Logos → Problems → Philosophy → Features �
 - [ ] GA4 計測ID（現在 `G-XXXXXXXXXX` プレースホルダー）
 - [ ] サイトURL確定（現在 `https://ats.opinio.co.jp`）
 - [ ] 導入企業ロゴの差し替え（Logos.tsx内プレースホルダー）
-- [ ] お客様の声の実データ差し替え（Testimonials.tsx）
 - [ ] 実績数字の検証（Numbers.tsx）
-- [ ] layout.tsxのメタデータを哲学ベースのコピーに更新
+- [ ] layout.tsxのメタデータを新コンセプトベースに更新
 - [ ] Vercelデプロイ・独自ドメイン設定
+- [ ] 旧コンポーネント（Problems.tsx, Philosophy.tsx, Features.tsx, Comparison.tsx）の削除
 
 ## よく使うコマンド
 

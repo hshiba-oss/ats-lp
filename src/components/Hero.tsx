@@ -9,21 +9,21 @@ export default function Hero() {
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 text-center">
         <p className="inline-block px-4 py-1.5 mb-6 text-xs font-medium text-accent bg-white/10 backdrop-blur rounded-full border border-white/20">
-          採用判断を、再現可能にする。
+          使うたびに、採用が進化する。
         </p>
 
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-tight">
-          「なぜ採用したか」を
+          データが、
           <br />
-          <span className="text-accent-light">記録できる</span>ATS
+          <span className="text-accent-light">採用を変える。</span>
         </h1>
 
         <p className="mt-6 text-base sm:text-lg text-white/80 max-w-2xl mx-auto leading-relaxed">
-          従来のATSは「誰が、今、どこにいるか」を管理してきました。
+          ルーティン業務の自動化、評価のデータ化、候補者体験の向上。
           <br className="hidden sm:block" />
-          Opinio ATSは「なぜその判断をしたか」を記録します。
+          Opinio ATSは、使い続けるほど採用精度が育つ
           <br className="hidden sm:block" />
-          採用を、属人的な判断からデータに基づく意思決定へ。
+          AI時代の採用インフラです。
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
@@ -34,10 +34,10 @@ export default function Hero() {
             資料請求する
           </a>
           <a
-            href="#philosophy"
+            href="#benefits"
             className="inline-flex items-center justify-center px-8 py-3.5 bg-white/10 text-white font-medium rounded-lg hover:bg-white/20 transition border border-white/20"
           >
-            Opinioの思想を知る
+            4つのベネフィットを見る
           </a>
         </div>
 

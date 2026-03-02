@@ -5,3 +5,100 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* ─── HubSpot Form Overrides ─── */
+.hs-form-frame iframe {
+  min-height: 500px;
+}
+
+.hs_cos_wrapper_type_form .hs-form,
+.hs-form-private {
+  font-family: "Noto Sans JP", "Inter", sans-serif !important;
+}
+
+.hs-form-private .hs-form-field label {
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  color: #332c54 !important;
+  margin-bottom: 0.375rem !important;
+}
+
+.hs-form-private .hs-input,
+.hs-form-private input[type="text"],
+.hs-form-private input[type="email"],
+.hs-form-private input[type="tel"],
+.hs-form-private input[type="number"],
+.hs-form-private select,
+.hs-form-private textarea {
+  width: 100% !important;
+  padding: 0.625rem 0.875rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 0.5rem !important;
+  font-size: 0.875rem !important;
+  color: #374151 !important;
+  background-color: #fff !important;
+  transition: border-color 0.2s, box-shadow 0.2s !important;
+  outline: none !important;
+}
+
+.hs-form-private .hs-input:focus,
+.hs-form-private input:focus,
+.hs-form-private select:focus,
+.hs-form-private textarea:focus {
+  border-color: #4e878c !important;
+  box-shadow: 0 0 0 3px rgba(78, 135, 140, 0.15) !important;
+}
+
+.hs-form-private .hs-submit .actions {
+  display: flex !important;
+  justify-content: center !important;
+  margin-top: 1.5rem !important;
+}
+
+.hs-form-private .hs-button,
+.hs-form-private input[type="submit"] {
+  background-color: #65b891 !important;
+  color: #fff !important;
+  font-weight: 500 !important;
+  font-size: 0.9375rem !important;
+  padding: 0.75rem 2.5rem !important;
+  border: none !important;
+  border-radius: 0.5rem !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s !important;
+  box-shadow: 0 4px 12px rgba(101, 184, 145, 0.3) !important;
+}
+
+.hs-form-private .hs-button:hover,
+.hs-form-private input[type="submit"]:hover {
+  background-color: #7ec9a4 !important;
+}
+
+.hs-form-private .hs-error-msgs label {
+  font-size: 0.75rem !important;
+  color: #ef4444 !important;
+  font-weight: 400 !important;
+}
+
+.hs-form-private .hs-richtext p {
+  font-size: 0.8125rem !important;
+  color: #6b7280 !important;
+  line-height: 1.5 !important;
+}
+
+.hs-form-private .legal-consent-container .hs-form-booleancheckbox label {
+  font-size: 0.8125rem !important;
+  color: #6b7280 !important;
+}
+
+.hs-form-private fieldset {
+  max-width: 100% !important;
+}
+
+.hs-form-private .input {
+  margin-right: 0 !important;
+}
+
+.hs-form-private .hs-form-field {
+  margin-bottom: 1.25rem !important;
+}

@@ -7,7 +7,7 @@ export default function Footer() {
             <p className="text-lg font-bold text-white tracking-tight">
               Opinio <span className="text-accent-light">ATS</span>
             </p>
-            <p className="text-sm mt-1">採用判断を、再現可能にする。</p>
+            <p className="text-sm mt-1">データが、採用を変える。</p>
           </div>
 
           <div className="flex items-center gap-6 text-sm">
